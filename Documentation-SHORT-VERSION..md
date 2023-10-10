@@ -47,7 +47,7 @@ Here are some examples of `data-id` keys and values for symbol instances:
 
 ## The API Constructor
 
-hypeDocument.setDescription(targetAttributeIDValue, descriptionText, {options});
+hypeDocument.setDescription(targetElementDataID, descriptionText, {options});
 
 ---
 
@@ -55,7 +55,7 @@ hypeDocument.setDescription(targetAttributeIDValue, descriptionText, {options});
 
 ```javascript
 //== Define the CSS selector for the target element
-const targetAttributeIDValue_6 = 'Description6';
+const targetElementDataID_6 = 'Description6';
 
 //== Define the text content for description text 
 var descriptionText6 = `What is Lorem Ipsum?
@@ -64,7 +64,7 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 When an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.`;
 
 //== Call the setDescription function to set up a description for the target element
-hypeDocument.setDescription(targetAttributeIDValue_6, descriptionText6, {
+hypeDocument.setDescription(targetElementDataID_6, descriptionText6, {
   /*== Call the setDescription function to set up a description for the target element
    Specify optional customization options */
   acceptsAutoClose:true,
@@ -76,7 +76,7 @@ hypeDocument.setDescription(targetAttributeIDValue_6, descriptionText6, {
 
 To create detail/summary elements, construct API calls by defining the following variables:
 
-- `targetElement`: The value of either the containing symbol or the standalone text box's `data-id` attribute.
+- `targetElementDataID: The value of either the containing symbol or the standalone text box's `data-id` attribute.
 - `descriptionText`: The literal formatted text for the detail/summary (or plain text if preferred).
 - `options`: Optional settings to style the resulting detail/summary.
 
