@@ -1,4 +1,4 @@
-SHORT VERSION. (see long version for comprehensive details )
+**SHORT VERSION. (see long version for comprehensive details )**
 
 # Hype SimpleDetails Extension Plugin API Documentation
 
