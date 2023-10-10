@@ -1,9 +1,11 @@
 Welcome to the Hype-SimpleDetails-Extension-Plugin--API wiki!
 
 
+# Hype SimpleDetails Extension Plugin API Documentation
+
 **SHORT VERSION. (see LONG VERSION for comprehensive details )**
 
-# Hype SimpleDetails Extension Plugin API Documentation
+---
 
 ## Introduction
 
