@@ -47,7 +47,7 @@ Here are some examples of `data-id` keys and values for symbol instances:
 
 ## Constructing API Calls
 
-```
+```javascript
 //== Define the CSS selector for the target element
 const targetSymbol_6 = 'Description6';
 
