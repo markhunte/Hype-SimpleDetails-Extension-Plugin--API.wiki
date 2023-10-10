@@ -45,6 +45,12 @@ Here are some examples of `data-id` keys and values for symbol instances:
 - One instance of a symbol named "symbolFoo" has `data-id` with the value of "symFoo1." This unique `data-id` value identifies this symbol instance.
 - A second instance of the "symbolFoo" symbol has `data-id` with the value of "symFoo2." This unique `data-id` value identifies another symbol instance.
 
+## The API Constructor
+
+hypeDocument.setDescription(targetAttributeIDValue, descriptionText, {options});
+
+---
+
 ## Constructing API Calls
 
 ```javascript
@@ -55,7 +61,7 @@ const targetSymbol_6 = 'Description6';
 var descriptionText6 = `What is Lorem Ipsum?
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s.
 
-When an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`;
+When an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.`;
 
 //== Call the setDescription function to set up a description for the target element
 hypeDocument.setDescription(targetSymbol_6, descriptionText6, {
