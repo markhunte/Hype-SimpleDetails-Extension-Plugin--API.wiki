@@ -47,7 +47,7 @@ Here are some examples of `data-id` keys and values for symbol instances:
 
 ## Constructing API Calls
 
-<code>
+```
 //== Define the CSS selector for the target element
 const targetSymbol_6 = 'Description6';
 
@@ -66,8 +66,7 @@ hypeDocument.setDescription(targetSymbol_6, descriptionText6, {
   leadingTextColor: 'white',        //== Set the color of the leading summary text 
   followingTextColor: '#76D6FF'      //== Set the color of the following summary 
 });
-
-</code>
+```
 
 To create detail/summary elements, construct API calls by defining the following variables:
 
